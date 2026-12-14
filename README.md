@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" alt="Aryan Shukla" width="100%" />
+<img src="https://raw.githubusercontent.com/aryanshukla8318-ops/aryanshukla8318-ops/main/header.svg" alt="Aryan Shukla" width="100%" />
 
 <a href="https://github.com/aryanshukla8318-ops">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Aryan+Shukla+%F0%9F%91%8B;B.Tech+CSE+(Data+Science)+%C2%B7+3rd+Year;Machine+Learning+Intern;I+build+voice+assistants+%26+AI+platforms;Code+smart.+Build+real.+Keep+improving." alt="Typing animation" />
@@ -127,4 +127,4 @@ A single live dashboard for disaster response teams, replacing scattered calls a
 
 > *"Code smart. Build real. Keep improving."*
 
-<img src="./footer.svg" alt="Footer" width="100%" />
+<img src="https://raw.githubusercontent.com/aryanshukla8318-ops/aryanshukla8318-ops/main/footer.svg" alt="Footer" width="100%" />
