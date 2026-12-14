@@ -84,7 +84,7 @@ A single live dashboard for disaster response teams, replacing scattered calls a
 
 **Frameworks & Databases**
 
-<img src="https://skillicons.dev/icons?i=react,vite,django,fastapi,mysql,postgres,redis" alt="Frameworks and databases" />
+<img src="https://skillicons.dev/icons?i=react,django,fastapi,mysql" alt="Frameworks and databases" />
 
 **Tools**
 
