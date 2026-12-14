@@ -22,7 +22,7 @@
 
 ## 🚀 About Me
 
-- 🎓 3rd-year B.Tech student at **Pranveer Singh Institute of Technology (PSIT), Kanpur** (AKTU)
+- 🎓 3rd-year B.Tech student at **Pranveer Singh Institute of Technology (PSIT), Kanpur**
 - 💼 **Machine Learning Intern** at Unified Mentor Pvt. Ltd. (May – Aug 2026)
 - 🧠 I learn by building: every project below started as a problem I wanted to solve
 - 🔭 Working on: voice-controlled automation, LLM-powered apps and backend systems
@@ -37,7 +37,7 @@
 
 - Worked on machine learning workflows: data handling, model building and experimentation
 - Applied Python-based ML techniques to project-based, real-world tasks
-- <!-- Add 1–2 specifics: dataset, model/algorithm used, accuracy or result achieved -->
+  
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -49,9 +49,9 @@ A Jarvis-inspired assistant that listens for the wake word **"Cypher"** and auto
 - Voice control, PC automation and security features
 - MySQL-backed user-knowledge database so the assistant learns user context
 - Desktop UI built with Tkinter; I handled the **UI and backend**
-- Planned: multilingual support (Hindi, English, Chinese, Russian, Japanese, Spanish) and LLM integration
+- Multilingual support (Hindi, English, Chinese, Russian, Japanese, Spanish) and LLM integration
 
-`Python` `Tkinter` `MySQL` · *Ongoing, team of 2*
+`Python` `Tkinter` `MySQL` · *Working on Reaseach Paper , Team of 2*
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -62,7 +62,7 @@ One platform for the whole hiring journey: **AI mock interviews, ATS resume anal
 - Working front-end prototype of the interview module (guided setup, voice engine, question tracker)
 - Architecture: React → FastAPI → LLM/NLP layer → PostgreSQL + Redis
 
-`React` `Vite` `FastAPI` `PostgreSQL` `Redis` `spaCy` `Sentence-Transformers` · *Major project, team of 4*
+`React` `Vite` `FastAPI` `PostgreSQL` `Redis` `spaCy` `Sentence-Transformers` · *Ongoing, Team of 4*
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -73,7 +73,7 @@ A single live dashboard for disaster response teams, replacing scattered calls a
 - Real-time incident tracking by location, type, severity and status
 - Decoupled Django REST backend and React frontend; AI severity prediction and early-warning signals planned
 
-`Django REST Framework` `React` `JWT`
+`Django REST Framework` `React` `JWT` · *Ongoing, Team of 2*
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -99,12 +99,11 @@ A single live dashboard for disaster response teams, replacing scattered calls a
 
 | Repository | What it is |
 |---|---|
-| **leetcode** | Problem-solving practice and solutions |
-| **hackerrank** | Competitive coding exercises |
+| **Smart_Language_Learning_Assisstant** | Web-Based language learning website |
 | **CYPHER-WEBSITE** | Web presence for the Cypher AI project |
-| **SLIA** | Web-based development project |
 | **MULTIPLE-WINDOWS-3D-DESIGN** | Creative JavaScript frontend experiment |
-| **my-website** | Personal website (HTML/CSS) |
+| **HACKERRANK** | Competitive coding exercises |
+| **LEETCODE** | Testing my coding skills |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
