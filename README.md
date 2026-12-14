@@ -8,7 +8,6 @@
 
 <p>
   <img src="https://img.shields.io/badge/B.Tech-3rd%20Year-0A66C2?style=for-the-badge" alt="B.Tech 3rd Year" />
-  <img src="https://img.shields.io/badge/ML%20Intern-Unified%20Mentor-7c3aed?style=for-the-badge" alt="ML Intern" />
   <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML%20%26%20Web-10b981?style=for-the-badge" alt="Focus" />
 </p>
 
