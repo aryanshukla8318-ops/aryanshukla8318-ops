@@ -101,7 +101,7 @@ A single live dashboard for disaster response teams, replacing scattered calls a
 |---|---|
 | **Smart_Language_Learning_Assisstant** | Web-Based language learning website |
 | **CYPHER-WEBSITE** | Web presence for the Cypher AI project |
-| **MULTIPLE-WINDOWS-3D-DESIGN** | Creative JavaScript frontend experiment |
+| **MULTIPLE-WINDOWS-3D-DESIGN** | Creative JavaScript Web frontend experiment |
 | **HACKERRANK** | Competitive coding exercises |
 | **LEETCODE** | Testing my coding skills |
 
