@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:7c3aed,100:10b981&height=200&section=header&text=Aryan%20Shukla&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=20" alt="Header" />
+<img src="./header.svg" alt="Aryan Shukla" width="100%" />
 
 <a href="https://github.com/aryanshukla8318-ops">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Aryan+Shukla+%F0%9F%91%8B;B.Tech+CSE+(Data+Science)+%C2%B7+3rd+Year;Machine+Learning+Intern;I+build+voice+assistants+%26+AI+platforms;Code+smart.+Build+real.+Keep+improving." alt="Typing animation" />
@@ -108,21 +108,6 @@ A single live dashboard for disaster response teams, replacing scattered calls a
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aryanshukla8318-ops&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanshukla8318-ops&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aryanshukla8318-ops&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryanshukla8318-ops&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
 ## 🎯 Currently
 
 - Taking CYPHER AI, CareerIntel and Trinetra from prototype to polished, deployable products
@@ -142,4 +127,4 @@ A single live dashboard for disaster response teams, replacing scattered calls a
 
 > *"Code smart. Build real. Keep improving."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:7c3aed,100:0A66C2&height=120&section=footer" alt="Footer" width="100%" />
+<img src="./footer.svg" alt="Footer" width="100%" />
