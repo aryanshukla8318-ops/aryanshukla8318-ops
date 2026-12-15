@@ -9,6 +9,7 @@
 <p>
   <img src="https://img.shields.io/badge/B.Tech-3rd%20Year-0A66C2?style=for-the-badge" alt="B.Tech 3rd Year" />
   <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML%20%26%20Web-10b981?style=for-the-badge" alt="Focus" />
+  <a href="https://aryan-shukla-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" /></a>
 </p>
 
 <p>
@@ -25,6 +26,7 @@
 - 💼 **Machine Learning Intern** at Unified Mentor Pvt. Ltd. (May – Aug 2026)
 - 🧠 I learn by building: every project below started as a problem I wanted to solve
 - 🔭 Working on: voice-controlled automation, LLM-powered apps and backend systems
+- 🌐 **Portfolio:** [View my animated portfolio website](https://aryan-shukla-portfolio.netlify.app)
 - 📍 Kanpur, India
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
@@ -50,7 +52,7 @@ A Jarvis-inspired assistant that listens for the wake word **"Cypher"** and auto
 - Desktop UI built with Tkinter; I handled the **UI and backend**
 - Multilingual support (Hindi, English, Chinese, Russian, Japanese, Spanish) and LLM integration
 
-`Python` `Tkinter` `MySQL` · *Working on Reaseach Paper , Team of 2*
+`Python` `Tkinter` `MySQL` · *Writing a research paper, Team of 2*
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -118,10 +120,10 @@ A single live dashboard for disaster response teams, replacing scattered calls a
 ## 🤝 Connect
 
 <p>
+  <a href="https://aryan-shukla-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/aryanshukla8318-ops"><img src="https://img.shields.io/badge/GitHub-aryanshukla8318--ops-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <!-- Add yours: -->
-  <!-- <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
-  <!-- <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> -->
+  <a href="https://www.linkedin.com/in/aryan-shukla-814586331/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:aryanshukla8318@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 > *"Code smart. Build real. Keep improving."*
